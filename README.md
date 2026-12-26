@@ -66,11 +66,11 @@ I'm a product-minded software engineer in New York, currently building at **Send
 ## Latest public activity
 
 <!-- BLOG-POST-LIST:START -->
-- [lookevink deleted](https://github.com/looskis/homebrew-tap/compare/630b3a56d5...0000000000)
-- [lookevink pushed homebrew-tap](https://github.com/looskis/homebrew-tap/compare/be8a0d4b96...b257e8135b)
-- [lookevink contributed to looskis/homebrew-tap](https://github.com/looskis/homebrew-tap/pull/2)
-- [lookevink contributed to looskis/homebrew-tap](https://github.com/looskis/homebrew-tap/pull/2)
-- [lookevink created a branch](https://github.com/looskis/homebrew-tap/compare/0000000000...630b3a56d5)
+- [lookevink contributed to looskis/runski](https://github.com/looskis/runski/pull/47)
+- [lookevink contributed to looskis/runski](https://github.com/looskis/runski/pull/47)
+- [lookevink deleted](https://github.com/looskis/runski/compare/32166af37f...0000000000)
+- [lookevink contributed to looskis/runski](https://github.com/looskis/runski/pull/46)
+- [lookevink pushed runski](https://github.com/looskis/runski/compare/0ca8b1f1ae...8bd4f7c471)
 <!-- BLOG-POST-LIST:END -->
 
 ## Beyond the code
